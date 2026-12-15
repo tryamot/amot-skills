@@ -18,7 +18,10 @@ amot note add --by "$AMOT_ACTOR" "The text of the note"
 
 - `--by "$AMOT_ACTOR"` is required; the variable is already set.
 - Quote the whole text. For several lines, put them in one quoted argument.
-- The note appears on the canvas; tell the user it was created.
+- It prints `Note criada: NOTE-3` and puts the note next to this terminal,
+  inside its Context Zone. Tell the user its code.
+- In a World with chains the new note is not chained to you: to read it
+  later, ask the user to chain it to this terminal.
 
 ## Read a note
 
