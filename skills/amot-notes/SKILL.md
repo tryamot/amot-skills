@@ -35,9 +35,25 @@ A note on the canvas that is not in your context cannot be read. Say so and
 ask the user to put it in your Context Zone or chain it to this terminal
 (see `amot-context`).
 
+## Edit a note (Techlead only)
+
+A Techlead can rewrite the notes of its context, so a loop does not pile up
+copies:
+
+| Want | Run |
+|---|---|
+| replace the text | `amot note edit NOTE-2 "new text"` |
+| add to the end | `amot note edit NOTE-2 --append "more text"` |
+| change the title | `amot note edit NOTE-2 --title "Title"` |
+
+A terminal that is not a Techlead cannot edit: tell the user. What you save
+is readable by `amot context show` right away, from any terminal that has the
+note in its context.
+
 ## What the CLI cannot do
 
-- list every note's text, edit, rename, move or delete a note;
-- connect or chain a note to a terminal.
+- list every note's text in one command (use `amot context show` for each);
+- edit a note that is not in your context, or from a terminal that is not a
+  Techlead.
 
 The user does these on the canvas. Say so instead of searching for a command.

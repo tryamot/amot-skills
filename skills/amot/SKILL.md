@@ -35,6 +35,7 @@ Lines starting with `[workspace] ensure_shared` are noise on stderr: add
 | what this terminal sees, what is connected or chained, a card code | `amot-context` |
 | creating or reading a note | `amot-notes` |
 | Techlead, subterminals, delegating, a message "[Amot] Tarefa MSG-n" | `amot-team` |
+| talking to another Techlead, moving or chaining cards, "[Amot] mensagem de" | `amot-techlead` |
 
 ## Quick commands
 
@@ -53,7 +54,7 @@ Lines starting with `[workspace] ensure_shared` are noise on stderr: add
 
 ## What does not exist
 
-No MCP. The CLI creates only notes (`amot note add`) and subterminals
-(`amot team spawn`). It does not move, resize or chain cards, edit or rename
-a note, or drive a browser portal: the user does that on the canvas. Say so
-instead of searching.
+No MCP. The CLI creates notes (`amot note add`) and subterminals
+(`amot team spawn`); only a Techlead edits notes (`amot note edit`) and moves
+or chains cards (`amot canvas`). A browser portal is driven by the user on the
+canvas. Say so instead of searching.
