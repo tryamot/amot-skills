@@ -26,7 +26,8 @@ A task typed into your terminal by Amot. Do the work, then always answer:
 | done | `amot team reply MSG-3 "what you did, short"` |
 | could not do it | `amot team reply MSG-3 --failed "why"` |
 
-`amot team inbox` lists your open tasks.
+`amot team inbox` lists your open tasks. A task failed with "interrompida"
+was lost when Amot closed: its Techlead sends it again.
 
 ## As a Techlead
 
@@ -37,13 +38,17 @@ A task typed into your terminal by Amot. Do the work, then always answer:
 | send a task | `amot team ask TERM-2 TERM-3 "the task"` |
 | send to all | `amot team ask --all "the task"` |
 | send and wait | `amot team ask TERM-2 --wait "the task"` |
+| send again after a timeout | same command plus the `--key` the error printed |
 | wait for tasks | `amot team wait MSG-1 MSG-2` (first one: `--any`) |
 | tasks I sent | `amot team inbox` |
+| what a subterminal shows now | `amot team peek TERM-3 --lines 60` |
 | cancel a task | `amot team cancel MSG-1` |
 | close a subterminal | `amot team close TERM-3` |
 
 Waiting stops after `--timeout` seconds (default 600). Add `--json` to parse
-any of them.
+any of them. A repeated `ask` with the same `--key` gives back the same tasks
+instead of creating copies. To talk to another Techlead, or to move or chain
+cards, open `amot-techlead`.
 
 ## Limits
 

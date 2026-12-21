@@ -45,5 +45,6 @@ cards, not to read them.
 
 - Run `amot context` first; do not guess what is connected.
 - Codes (`TERM-2`, `NOTE-1`) are how the user names cards: use them in answers.
-- The CLI cannot move or chain cards; the user does it on the canvas. To
-  create a note use `amot-notes`; a subterminal, `amot-team`.
+- Only a Techlead moves or chains cards (`amot canvas`, see `amot-team`); any
+  other terminal asks the user to do it on the canvas. To create a note use
+  `amot-notes`; a subterminal, `amot-team`.
