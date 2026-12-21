@@ -41,6 +41,7 @@ was lost when Amot closed: its Techlead sends it again.
 | send again after a timeout | same command plus the `--key` the error printed |
 | wait for tasks | `amot team wait MSG-1 MSG-2` (first one: `--any`) |
 | tasks I sent | `amot team inbox` |
+| what a subterminal shows now | `amot team peek TERM-3 --lines 60` |
 | cancel a task | `amot team cancel MSG-1` |
 | close a subterminal | `amot team close TERM-3` |
 
