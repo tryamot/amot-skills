@@ -35,6 +35,7 @@ Lines starting with `[workspace] ensure_shared` are noise on stderr: add
 | what this terminal sees, what is connected or chained, a card code | `amot-context` |
 | creating or reading a note | `amot-notes` |
 | Techlead, subterminals, delegating, a message "[Amot] Tarefa MSG-n" | `amot-team` |
+| seeing a web page or a build (screenshot, text, console) | `amot-web` |
 
 ## Quick commands
 
