@@ -25,8 +25,7 @@ terminal card. What you may read is your **context** (see `amot-context`).
 | `AMOT_WORLD_DB` | the World this terminal belongs to |
 | `AMOT_BROKER`, `AMOT_TERMINAL_TOKEN` | used by `amot team` |
 
-Lines starting with `[workspace] ensure_shared` are noise on stderr: add
-`2>/dev/null` (PowerShell: `2>$null`) if they get in the way.
+Lines starting with `[workspace] ensure_shared` are stderr noise: add `2>/dev/null` (PowerShell: `2>$null`).
 
 ## Which skill to open
 
@@ -35,15 +34,16 @@ Lines starting with `[workspace] ensure_shared` are noise on stderr: add
 | what this terminal sees, what is connected or chained, a card code | `amot-context` |
 | creating or reading a note | `amot-notes` |
 | Techlead, subterminals, delegating, a message "[Amot] Tarefa MSG-n" | `amot-team` |
-| seeing a web page or a build (screenshot, text, console) | `amot-web` |
+| seeing or operating a web page or a build (screenshot, click, type, eval) | `amot-web` |
+| seeing or operating an Android phone or emulator (screenshot, tap, install apk, logcat) | `amot-device` |
+| a file the user dropped or pasted (PDF, image, document) | `amot-file` |
 | talking to another Techlead, moving or chaining cards, "[Amot] mensagem de" | `amot-techlead` |
 
 ## Quick commands
 
 | Want | Run |
 |---|---|
-| what this terminal sees | `amot context` |
-| every card on the canvas | `amot components` |
+| what this terminal sees / every card on the canvas | `amot context` / `amot components` |
 | which terminal am I | `amot team whoami` |
 
 ## Errors

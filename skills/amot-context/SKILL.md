@@ -21,7 +21,9 @@ Each World uses one of two modes, chosen by the user:
   tell the user to chain a card to this terminal on the canvas.
 
 `amot context` prints which mode applies, then one line per card:
-`CODE TYPE NAME`.
+`CODE TYPE NAME`. Codes: `TERM` terminal, `NOTE` note, `FILE` file, `DIR` folder, `DOC`
+dropped file (`amot-file`), `ZONE` zone, `WEB` page (`amot-web`), `DEV` Android
+device (`amot-device`).
 
 ## Commands
 

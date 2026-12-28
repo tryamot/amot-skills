@@ -44,6 +44,8 @@ was lost when Amot closed: its Techlead sends it again.
 | what a subterminal shows now | `amot team peek TERM-3 --lines 60` |
 | cancel a task | `amot team cancel MSG-1` |
 | close a subterminal | `amot team close TERM-3` |
+| a Web card chained to me | `amot team web localhost:5173` (then `amot-web`) |
+| a Device card chained to me | `amot team device` (then `amot-device`) |
 
 Waiting stops after `--timeout` seconds (default 600). Add `--json` to parse
 any of them. A repeated `ask` with the same `--key` gives back the same tasks
