@@ -1,0 +1,12 @@
+
+# segredos: nunca no git (o .env.example, sem valores, vai)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+keys/
+secrets/
+.vercel/
