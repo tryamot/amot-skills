@@ -9,6 +9,10 @@ Skills that teach coding agents (Claude Code, Codex, OpenCode) running in
 | `amot-context` | what this terminal sees (Context Zone or chains), `amot context`, `amot components` |
 | `amot-notes` | create a note, read a note from the context |
 | `amot-team` | Techlead and subterminals, `amot team`, answering "[Amot] Tarefa MSG-n" |
+| `amot-techlead` | talking to another Techlead, moving and chaining cards, answering "[Amot] mensagem de TERM-n" |
+| `amot-web` | see and operate a web page or a build through a Web card: screenshot, click, type, eval, serve |
+| `amot-device` | see and operate an Android phone or emulator through a Device card: screenshot, tap, swipe, install, logcat |
+| `amot-file` | read a file the user dropped into the canvas (PDF, image, text) through its card |
 
 ## No MCP: the CLI is the interface
 
